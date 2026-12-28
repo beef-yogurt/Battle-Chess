@@ -1,0 +1,73 @@
+<p align="center"><img src="pictures/logo.png" width="420" alt="Battle Chess"></p>
+
+# Battle Chess
+
+Full chess, where every capture is a fight between two living statues.
+
+![A queen cuts down a bishop](pictures/queen.gif)
+
+### [Play in your browser](https://beef-yogurt.github.io/Beef-Yogurt-s-LAUNCHER/play/battle-chess/)
+
+Nothing to install. It works on phones too.
+
+### Or download the app
+
+| | |
+|---|---|
+| **Windows** | [Download the installer](https://github.com/beef-yogurt/Battle-Chess/releases/latest/download/Battle-Chess-Windows.exe) |
+| **Mac** | [Download the disk image](https://github.com/beef-yogurt/Battle-Chess/releases/latest/download/Battle-Chess-Mac.dmg), for Apple and Intel Macs |
+| **Linux** | [Download the AppImage](https://github.com/beef-yogurt/Battle-Chess/releases/latest/download/Battle-Chess-Linux.AppImage) |
+| **Android** | [Download the APK](https://github.com/beef-yogurt/Battle-Chess/releases/latest/download/Battle-Chess-Android.apk) |
+
+It's also in [Beef Yogurt's Vibe Projects](https://github.com/beef-yogurt/Beef-Yogurt-s-LAUNCHER), which updates it for you.
+
+## The fights
+
+Every piece has two finishers and takes turns between them. They're bloody, so it's not one for small children.
+
+| | |
+|---|---|
+| ![A king smashes a knight](pictures/king.gif) | ![A knight tramples a pawn](pictures/knight.gif) |
+
+![A bishop burns a rook from the inside](pictures/bishop.gif)
+
+## Play a friend
+
+Press **Friend** and make a code. Your friend types in the five letters or opens your link.
+
+You set up the battle together: rules, clock, armies, colors and place. Either of you can change anything, and it starts when you both accept.
+
+![Setting up a battle together](pictures/friend.jpg)
+
+You connect straight to each other, so your friend's device can see your internet address. Only share codes with people you know.
+
+## Ten armies
+
+![Seven of the ten armies](pictures/armies.jpg)
+
+Each side picks its own army and two colors.
+
+## Eleven places
+
+![Volcano, Sunken Atlantis, Frozen Peak and Enchanted Forest](pictures/places.jpg)
+
+## Against the computer
+
+![The board in the Gothic Hall](pictures/board.jpg)
+
+The first opponent misses a lot, and each win brings a slightly sharper one. There's also a campaign of nine battles, plus Chess960, Horde and King of the Hill.
+
+## Installing
+
+The apps are unsigned, so your device may ask if you're sure.
+
+- **Windows:** at "Windows protected your PC", press **More info**, then **Run anyway**.
+- **Mac:** drag the game to Applications and open it. When the Mac refuses, open **System Settings > Privacy & Security**, scroll down and press **Open Anyway**.
+- **Linux:** allow the file to run in its **Properties**, then double-click it.
+- **Android:** open the downloaded file and allow your browser to install apps when it asks.
+
+## Credits
+
+Game, art, sounds and name: Beef Yogurt. All rights reserved.
+
+Made with [three.js](https://threejs.org), [PeerJS](https://peerjs.com) and [Electron](https://www.electronjs.org) (MIT). The theme music is played by the FluidR3 GM instruments by Frank Wen (MIT).
