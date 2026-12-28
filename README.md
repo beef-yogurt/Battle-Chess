@@ -8,9 +8,13 @@ Full chess, where every capture is a fight between two living statues.
 
 ### [Play in your browser](https://beef-yogurt.github.io/Beef-Yogurt-s-LAUNCHER/play/battle-chess/)
 
-Nothing to install. It works on phones too.
+Nothing to install. It works on phones too, upright or sideways.
+
+![The main menu](pictures/menu.jpg)
 
 ### Or download the app
+
+The browser has version 3.1.0. The apps are still 3.0.0, and 3.1.0 follows soon.
 
 | | |
 |---|---|
@@ -23,7 +27,7 @@ It's also in [Beef Yogurt's Vibe Projects](https://github.com/beef-yogurt/Beef-Y
 
 ## The fights
 
-Every piece has two finishers and takes turns between them. They're bloody, so it's not one for small children.
+They happen on the real squares, with every other piece still standing around them. Every piece has two finishers and takes turns between them. Blood stays on the board, and a piece that crosses it leaves a skid mark, so it's not one for small children.
 
 | | |
 |---|---|
@@ -33,7 +37,7 @@ Every piece has two finishers and takes turns between them. They're bloody, so i
 
 ## Play a friend
 
-Press **Friend** and make a code. Your friend types in the five letters or opens your link.
+Press **Play a friend online** and make a code. Your friend types in the five letters or opens your link.
 
 You set up the battle together: rules, clock, armies, colors and place. Either of you can change anything, and it starts when you both accept.
 
@@ -53,9 +57,15 @@ Each side picks its own army and two colors.
 
 ## Against the computer
 
-![The board in the Gothic Hall](pictures/board.jpg)
+![A battle in the Gothic Hall](pictures/board.jpg)
 
 The first opponent misses a lot, and each win brings a slightly sharper one. There's also a campaign of nine battles, plus Chess960, Horde and King of the Hill.
+
+## On a phone
+
+![The game on a phone held sideways](pictures/phone.jpg)
+
+Tap a piece, then a square. Pinch to zoom.
 
 ## Installing
 
@@ -70,4 +80,4 @@ The apps are unsigned, so your device may ask if you're sure.
 
 Game, art, sounds and name: Beef Yogurt. All rights reserved.
 
-Made with [three.js](https://threejs.org), [PeerJS](https://peerjs.com) and [Electron](https://www.electronjs.org) (MIT). The theme music is played by the FluidR3 GM instruments by Frank Wen (MIT).
+Made with [three.js](https://threejs.org), [PeerJS](https://peerjs.com) and [Electron](https://www.electronjs.org) (MIT). Lettering: Cinzel and Barlow Semi Condensed (SIL Open Font License). The theme music is played by the FluidR3 GM instruments by Frank Wen (MIT).
