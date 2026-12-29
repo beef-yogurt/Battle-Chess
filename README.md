@@ -14,7 +14,7 @@ Nothing to install. It works on phones too, upright or sideways.
 
 ### Or download the app
 
-The browser has version 3.2.0. The Windows, Mac and Linux apps are 3.1.0 and the Android app is 3.0.0. New ones follow soon.
+The browser version and the Windows, Mac and Linux apps are 3.2.0. The Android app is still 3.0.0, and a new one follows soon.
 
 | | |
 |---|---|
