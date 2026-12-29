@@ -14,7 +14,7 @@ Nothing to install. It works on phones too, upright or sideways.
 
 ### Or download the app
 
-The browser has version 3.1.0. The apps are still 3.0.0, and 3.1.0 follows soon.
+The browser has version 3.2.0. The Windows, Mac and Linux apps are 3.1.0 and the Android app is 3.0.0. New ones follow soon.
 
 | | |
 |---|---|
@@ -78,6 +78,8 @@ The apps are unsigned, so your device may ask if you're sure.
 
 ## Credits
 
-Game, art, sounds and name: Beef Yogurt. All rights reserved.
+Game, art and name: Beef Yogurt. All rights reserved.
+
+Most sound effects are recordings from [Soundza](https://soundza.com).
 
 Made with [three.js](https://threejs.org), [PeerJS](https://peerjs.com) and [Electron](https://www.electronjs.org) (MIT). Lettering: Cinzel and Barlow Semi Condensed (SIL Open Font License). The theme music is played by the FluidR3 GM instruments by Frank Wen (MIT).
