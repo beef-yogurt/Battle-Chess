@@ -67,7 +67,7 @@ Each side picks its own army and two colors.
 
 ![A battle in the Gothic Hall](pictures/board.jpg)
 
-The first opponent misses a lot, and each win brings a slightly sharper one. There's also a campaign of sixteen battles with four bosses, a puzzle every day, twelve lessons for beginners and 26 trophies, plus Chess960, Horde and King of the Hill.
+The first opponent misses a lot, and each win brings a slightly sharper one. There's also a campaign of sixteen battles with four bosses, which gets easier each time you lose, a puzzle every day, twelve lessons for beginners and 26 trophies, plus Chess960, Horde and King of the Hill.
 
 ![The Pale King, the last boss](pictures/boss.jpg)
 
