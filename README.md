@@ -14,7 +14,7 @@ Nothing to install. It works on phones too, upright or sideways.
 
 ### Or download the app
 
-The browser has version 3.5. The Windows, Mac and Linux apps are 3.2 and the Android app is 3.0. New ones follow in January. To play a friend, you both need the same version.
+The browser has version 3.6. The Windows, Mac and Linux apps are 3.2 and the Android app is 3.0. New ones follow in January. To play a friend, you both need the same version.
 
 | | |
 |---|---|
@@ -27,7 +27,7 @@ It's also in [Beef Yogurt's Vibe Projects](https://github.com/beef-yogurt/Beef-Y
 
 ## The fights
 
-They happen on the real squares, with every other piece still standing around them. Every piece has three finishers and takes turns between them. Blood stays on the board, and a piece that crosses it leaves a skid mark, so it's not one for small children.
+They happen on the real squares, with every other piece still standing around them. Every piece has three finishers and takes turns between them. Vikings, Samurai, Pirates and War Machines know two more that belong to them alone. Blood stays on the board, and a piece that crosses it leaves a skid mark, so it's not one for small children.
 
 | | |
 |---|---|
@@ -65,6 +65,10 @@ The newest are the Vikings, the Samurai and the Pirates, and the War Machines ar
 |---|---|
 | ![A Viking knight takes a queen](pictures/viking-knight.gif) | ![A Samurai queen against a Pirate queen](pictures/samurai-queen.gif) |
 
+| | |
+|---|---|
+| ![A Pirate calls the kraken](pictures/pirate-kraken.gif) | ![A Viking dragon ship breaks through the board](pictures/viking-dragon.gif) |
+
 Each side picks its own army and two colors.
 
 ## Eighteen places
@@ -81,11 +85,13 @@ Each side picks its own army and two colors.
 
 Four cups, with four champions each. Beat all four in a row and the cup is yours. You may lose once.
 
+Or hold one with friends. Up to eight of you join with a single code, computer champions take the empty seats, and the winner gets the cup.
+
 ## Against the computer
 
 ![A battle in the Gothic Hall](pictures/board.jpg)
 
-The first opponent misses a lot, and each win brings a slightly sharper one. There's also a campaign of sixteen battles with four bosses, which gets easier each time you lose, a puzzle every day, twelve lessons for beginners and 28 trophies, plus Chess960, Horde and King of the Hill.
+The first opponent misses a lot, and each win brings a slightly sharper one. There's also a campaign of sixteen battles with four bosses, which gets easier each time you lose, a puzzle every day, twelve lessons for beginners and 30 trophies, plus Chess960, Horde and King of the Hill.
 
 ![The Pale King, the last boss](pictures/boss.jpg)
 
