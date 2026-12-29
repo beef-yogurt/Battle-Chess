@@ -1,0 +1,80 @@
+{
+  "name": "battle-chess",
+  "version": "3.1.0",
+  "private": true,
+  "description": "Chess where every capture is a fight",
+  "author": {
+    "name": "beef-yogurt",
+    "email": "beef-yogurt@users.noreply.github.com"
+  },
+  "homepage": "https://github.com/beef-yogurt/Battle-Chess",
+  "main": "desktop/main.js",
+  "scripts": {
+    "seal": "node tools/seal.js",
+    "start": "npm run seal && electron .",
+    "dist": "npm run seal && electron-builder --publish never"
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.beefyogurt.battlechess",
+    "productName": "Battle Chess",
+    "files": [
+      "desktop/**",
+      "package.json"
+    ],
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "electronLanguages": [
+      "en-US",
+      "en"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "Battle-Chess-Windows.${ext}"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false
+    },
+    "mac": {
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "universal"
+          ]
+        }
+      ],
+      "artifactName": "Battle-Chess-Mac.${ext}",
+      "category": "public.app-category.board-games",
+      "identity": "-",
+      "hardenedRuntime": false
+    },
+    "linux": {
+      "target": [
+        {
+          "target": "AppImage",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "Battle-Chess-Linux.${ext}",
+      "category": "Game",
+      "executableName": "battle-chess"
+    },
+    "publish": null
+  }
+}

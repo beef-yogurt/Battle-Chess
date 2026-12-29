@@ -1,0 +1,66 @@
+# Makes the downloads: builds the Windows, Mac and Linux apps from the sealed game, starts each one and plays a move, and only then releases them.
+name: Apps
+on:
+  push: { branches: [build] }
+permissions: { contents: write }
+concurrency: { group: apps }
+env: { GH_TOKEN: '${{ github.token }}', CSC_IDENTITY_AUTO_DISCOVERY: 'false' }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { version: '${{ steps.v.outputs.version }}', build: '${{ steps.v.outputs.build }}' }
+    steps:
+      - uses: actions/checkout@v5
+      - id: v
+        run: |
+          V=$(cat version.txt); echo "version=$V" >> "$GITHUB_OUTPUT"
+          if gh release view "v$V" >/dev/null 2>&1; then echo "$V is already out"; echo build=no >> "$GITHUB_OUTPUT"; else echo build=yes >> "$GITHUB_OUTPUT"; fi
+  build:
+    needs: plan
+    if: needs.plan.outputs.build == 'yes'
+    strategy: { fail-fast: false, matrix: { include: [{ os: windows-latest, flag: --win, file: Battle-Chess-Windows.exe }, { os: macos-15-intel, flag: --mac, file: Battle-Chess-Mac.dmg }, { os: ubuntu-latest, flag: --linux, file: Battle-Chess-Linux.AppImage }] } }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22 }
+      - run: npm ci --no-audit --no-fund
+      - run: npx electron-builder ${{ matrix.flag }} --publish never
+      - name: Install it and play a move (Windows)
+        if: runner.os == 'Windows'
+        run: |
+          Start-Process dist/Battle-Chess-Windows.exe -ArgumentList '/S' -Wait
+          $exe = Get-ChildItem "$env:LOCALAPPDATA/Programs" -Recurse -Filter 'battle-chess.exe' | Select-Object -First 1
+          if (-not $exe) { $exe = Get-ChildItem "$env:LOCALAPPDATA/Programs" -Recurse -Filter 'Battle Chess.exe' | Select-Object -First 1 }
+          if (-not $exe) { throw 'The installer did not install the game.' }
+          $p = Start-Process $exe.FullName -ArgumentList '--check', "--out=$env:RUNNER_TEMP\check.txt", '--enable-unsafe-swiftshader' -PassThru; $p.WaitForExit(240000) | Out-Null
+          $r = Get-Content "$env:RUNNER_TEMP\check.txt"; Write-Output $r; if ($r -notlike 'ok*') { throw 'The game did not work.' }
+      # an Intel Mac: GitHub often has no newer ones free, and both make the same app. It has no 3D, so no move is played on it
+      - name: Open the disk image and start the app (Mac)
+        if: runner.os == 'macOS'
+        run: |
+          hdiutil attach dist/Battle-Chess-Mac.dmg -mountpoint /tmp/dmg -nobrowse -quiet; cp -R "/tmp/dmg/Battle Chess.app" /tmp/; codesign --verify --deep --strict "/tmp/Battle Chess.app"; lipo -archs /tmp/Battle\ Chess.app/Contents/MacOS/*
+          b=$(ls /tmp/Battle\ Chess.app/Contents/MacOS/* | head -1); "$b" --check --out=/tmp/check.txt --enable-unsafe-swiftshader & for i in $(seq 1 120); do [ -s /tmp/check.txt ] && break; sleep 2; done; cat /tmp/check.txt; grep -Eq '^(ok|no 3D)' /tmp/check.txt
+      - name: Start it and play a move (Linux)
+        if: runner.os == 'Linux'
+        run: |
+          chmod +x dist/*.AppImage; dist/Battle-Chess-Linux.AppImage --appimage-extract >/dev/null
+          timeout 240 xvfb-run -a ./squashfs-root/AppRun --no-sandbox --check --out=/tmp/check.txt --enable-unsafe-swiftshader || true; cat /tmp/check.txt; grep -q '^ok' /tmp/check.txt
+      - uses: actions/upload-artifact@v4
+        with: { name: 'app-${{ matrix.file }}', path: 'dist/${{ matrix.file }}', retention-days: 1, compression-level: 0 }
+  release:
+    needs: [plan, build]
+    if: always() && needs.plan.result == 'success' && (needs.build.result == 'success' || needs.build.result == 'skipped')
+    runs-on: ubuntu-latest
+    env: { V: '${{ needs.plan.outputs.version }}', APK: Battle-Chess-Android.apk, NAME: Battle Chess }
+    steps:
+      - uses: actions/checkout@v5
+      - if: needs.plan.outputs.build == 'yes'
+        uses: actions/download-artifact@v5
+        with: { pattern: app-*, path: out, merge-multiple: true }
+      - name: Release them together, so no download link is ever empty
+        run: |
+          # the Android app is signed in private and can arrive later. Until then the last one stays
+          mkdir -p out; have=$(cat android.txt 2>/dev/null || true); if [ "$have" = "$V" ]; then cp $APK out/; elif [ "${{ needs.plan.outputs.build }}" = yes ]; then last=$(gh release view --json tagName -q .tagName); gh release download "$last" -p $APK -D out; printf '\n\n**Android** is still an earlier version. %s follows soon.\n' "$V" >> notes.md; fi
+          ls -la out; if [ "${{ needs.plan.outputs.build }}" = yes ]; then [ "$(ls out | wc -l)" = 4 ]; gh release create "v$V" out/* --target main --latest --title "$NAME $V" --notes-file notes.md; elif [ -s "out/$APK" ]; then gh release upload "v$V" "out/$APK" --clobber; gh release edit "v$V" --notes-file notes.md; fi
