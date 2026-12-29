@@ -14,7 +14,7 @@ Nothing to install. It works on phones too, upright or sideways.
 
 ### Or download the app
 
-The browser version and the Windows, Mac and Linux apps are 3.2.0. The Android app is still 3.0.0, and a new one follows soon.
+The browser has version 3.3. The Windows, Mac and Linux apps are 3.2 and the Android app is 3.0. New ones follow in January. To play a friend, you both need the same version.
 
 | | |
 |---|---|
@@ -27,13 +27,19 @@ It's also in [Beef Yogurt's Vibe Projects](https://github.com/beef-yogurt/Beef-Y
 
 ## The fights
 
-They happen on the real squares, with every other piece still standing around them. Every piece has two finishers and takes turns between them. Blood stays on the board, and a piece that crosses it leaves a skid mark, so it's not one for small children.
+They happen on the real squares, with every other piece still standing around them. Every piece has three finishers and takes turns between them. Blood stays on the board, and a piece that crosses it leaves a skid mark, so it's not one for small children.
 
 | | |
 |---|---|
 | ![A king smashes a knight](pictures/king.gif) | ![A knight tramples a pawn](pictures/knight.gif) |
 
-![A bishop burns a rook from the inside](pictures/bishop.gif)
+| | |
+|---|---|
+| ![A bishop burns a rook from the inside](pictures/bishop.gif) | ![A rook rams a knight and lands on it](pictures/rook.gif) |
+
+Checkmate gets a scene of its own.
+
+![A queen hunts down the king](pictures/checkmate.gif)
 
 ## Play a friend
 
@@ -43,6 +49,8 @@ You set up the battle together: rules, clock, armies, colors and place. Either o
 
 ![Setting up a battle together](pictures/friend.jpg)
 
+Play one battle, or best of 3 or 5. You can also send people a link to watch.
+
 You connect straight to each other, so your friend's device can see your internet address. Only share codes with people you know.
 
 ## Ten armies
@@ -51,15 +59,17 @@ You connect straight to each other, so your friend's device can see your interne
 
 Each side picks its own army and two colors.
 
-## Eleven places
+## Thirteen places
 
-![Volcano, Sunken Atlantis, Frozen Peak and Enchanted Forest](pictures/places.jpg)
+![Volcano, Sunken Atlantis, Frozen Peak, Enchanted Forest, Golden Court and Blood Moon Hall](pictures/places.jpg)
 
 ## Against the computer
 
 ![A battle in the Gothic Hall](pictures/board.jpg)
 
-The first opponent misses a lot, and each win brings a slightly sharper one. There's also a campaign of nine battles, plus Chess960, Horde and King of the Hill.
+The first opponent misses a lot, and each win brings a slightly sharper one. There's also a campaign of sixteen battles with four bosses, a puzzle every day, twelve lessons for beginners and 26 trophies, plus Chess960, Horde and King of the Hill.
+
+![The Pale King, the last boss](pictures/boss.jpg)
 
 ## On a phone
 
