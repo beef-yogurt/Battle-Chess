@@ -14,7 +14,7 @@ Nothing to install. It works on phones too, upright or sideways.
 
 ### Or download the app
 
-The browser has version 3.4. The Windows, Mac and Linux apps are 3.2 and the Android app is 3.0. New ones follow in January. To play a friend, you both need the same version.
+The browser has version 3.5. The Windows, Mac and Linux apps are 3.2 and the Android app is 3.0. New ones follow in January. To play a friend, you both need the same version.
 
 | | |
 |---|---|
@@ -53,29 +53,39 @@ Play one battle, or best of 3 or 5. You can also send people a link to watch.
 
 You connect straight to each other, so your friend's device can see your internet address. Only share codes with people you know.
 
-## Eleven armies
+## Twelve armies
 
-![Seven of the armies](pictures/armies.jpg)
+![All twelve armies](pictures/armies.jpg)
 
-The newest is the Tomb Guard. They fall apart into sand.
+The newest are the Vikings, the Samurai and the Pirates, and the War Machines are rebuilt from scratch.
+
+![Vikings, Samurai, Pirates and War Machines](pictures/new-armies.jpg)
 
 | | |
 |---|---|
-| ![The Tomb Guard](pictures/tomb-guard.jpg) | ![A bishop buries a knight](pictures/tomb-bishop.gif) |
+| ![A Viking knight takes a queen](pictures/viking-knight.gif) | ![A Samurai queen against a Pirate queen](pictures/samurai-queen.gif) |
 
 Each side picks its own army and two colors.
 
-## Fourteen places
+## Eighteen places
+
+![Snowy Longhouse, Blossom Garden, Pirate Deck and Machine Foundry](pictures/new-places.jpg)
 
 ![Volcano, Sunken Atlantis, Frozen Peak, Enchanted Forest, Golden Court and Blood Moon Hall](pictures/places.jpg)
 
 ![Pharaoh's Tomb](pictures/tomb.jpg)
 
+## The tournament
+
+![A golden cup rises out of the board](pictures/cup.jpg)
+
+Four cups, with four champions each. Beat all four in a row and the cup is yours. You may lose once.
+
 ## Against the computer
 
 ![A battle in the Gothic Hall](pictures/board.jpg)
 
-The first opponent misses a lot, and each win brings a slightly sharper one. There's also a campaign of sixteen battles with four bosses, which gets easier each time you lose, a puzzle every day, twelve lessons for beginners and 26 trophies, plus Chess960, Horde and King of the Hill.
+The first opponent misses a lot, and each win brings a slightly sharper one. There's also a campaign of sixteen battles with four bosses, which gets easier each time you lose, a puzzle every day, twelve lessons for beginners and 28 trophies, plus Chess960, Horde and King of the Hill.
 
 ![The Pale King, the last boss](pictures/boss.jpg)
 
