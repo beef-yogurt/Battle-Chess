@@ -14,7 +14,7 @@ Nothing to install. It works on phones too, upright or sideways.
 
 ### Or download the app
 
-The browser has version 3.3. The Windows, Mac and Linux apps are 3.2 and the Android app is 3.0. New ones follow in January. To play a friend, you both need the same version.
+The browser has version 3.4. The Windows, Mac and Linux apps are 3.2 and the Android app is 3.0. New ones follow in January. To play a friend, you both need the same version.
 
 | | |
 |---|---|
@@ -45,7 +45,7 @@ Checkmate gets a scene of its own.
 
 Press **Play a friend online** and make a code. Your friend types in the five letters or opens your link.
 
-You set up the battle together: rules, clock, armies, colors and place. Either of you can change anything, and it starts when you both accept.
+You set up the battle together: rules, clock, armies, colors and place. Either of you can change anything, and it starts when you both accept. The game remembers who's beaten who.
 
 ![Setting up a battle together](pictures/friend.jpg)
 
@@ -53,15 +53,23 @@ Play one battle, or best of 3 or 5. You can also send people a link to watch.
 
 You connect straight to each other, so your friend's device can see your internet address. Only share codes with people you know.
 
-## Ten armies
+## Eleven armies
 
-![Seven of the ten armies](pictures/armies.jpg)
+![Seven of the armies](pictures/armies.jpg)
+
+The newest is the Tomb Guard. They fall apart into sand.
+
+| | |
+|---|---|
+| ![The Tomb Guard](pictures/tomb-guard.jpg) | ![A bishop buries a knight](pictures/tomb-bishop.gif) |
 
 Each side picks its own army and two colors.
 
-## Thirteen places
+## Fourteen places
 
 ![Volcano, Sunken Atlantis, Frozen Peak, Enchanted Forest, Golden Court and Blood Moon Hall](pictures/places.jpg)
+
+![Pharaoh's Tomb](pictures/tomb.jpg)
 
 ## Against the computer
 
