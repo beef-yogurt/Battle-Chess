@@ -2,9 +2,11 @@
 
 # Battle Chess
 
-Full chess, where every capture is a fight between two living statues.
+No piece goes quietly.
 
-![A queen cuts down a bishop](pictures/queen.gif)
+Full chess with living statues. Take a piece, and the two of them settle it right there on the board.
+
+![A queen takes a pawn](pictures/queen.gif)
 
 ### [Play in your browser](https://beef-yogurt.github.io/Beef-Yogurt-s-LAUNCHER/play/battle-chess/)
 
@@ -14,7 +16,7 @@ Nothing to install. It works on phones too, upright or sideways.
 
 ### Or download the app
 
-The browser has version 3.7. The Windows, Mac and Linux apps are 3.2 and the Android app is 3.0. New ones follow in January. To play a friend, you both need the same version.
+The browser has version 3.8. The Windows, Mac and Linux apps are 3.2 and the Android app is 3.0. New ones follow in January. To play a friend, you both need the same version.
 
 | | |
 |---|---|
@@ -27,15 +29,15 @@ It's also in [Beef Yogurt's Vibe Projects](https://github.com/beef-yogurt/Beef-Y
 
 ## The fights
 
-They happen on the real squares, with every other piece still standing around them. Every piece has three finishers and takes turns between them. Vikings, Samurai, Pirates and War Machines know two more that belong to them alone. Blood stays on the board, and a piece that crosses it leaves a skid mark, so it's not one for small children.
+They happen on the real squares, with every other piece still standing around them. Every piece has three finishers and takes turns between them. Vikings, Samurai, Pirates and War Machines know two more that belong to them alone. There's no blood: they break like statues, and lie beside the board the way they fell.
 
 | | |
 |---|---|
-| ![A king smashes a knight](pictures/king.gif) | ![A knight tramples a pawn](pictures/knight.gif) |
+| ![A king smashes a knight](pictures/king.gif) | ![A Viking knight takes a bishop](pictures/knight.gif) |
 
 | | |
 |---|---|
-| ![A bishop burns a rook from the inside](pictures/bishop.gif) | ![A rook rams a knight and lands on it](pictures/rook.gif) |
+| ![A bishop takes a rook](pictures/bishop.gif) | ![A rook rams a knight and lands on it](pictures/rook.gif) |
 
 Checkmate gets a scene of its own.
 
@@ -43,15 +45,17 @@ Checkmate gets a scene of its own.
 
 ## Play a friend
 
-Press **Play a friend online** and make a code. Your friend types in the five letters or opens your link.
+Press **Two players**, then **Play a friend online**, and make a code. Your friend types in the five letters or opens your link.
 
-You set up the battle together: rules, clock, armies, colors and place. Either of you can change anything, and it starts when you both accept. The game remembers who's beaten who.
+You set up the battle together: rules, clock, armies, hints and place. Either of you can change anything, and it starts when you both accept. The game remembers who's beaten who.
 
 ![Setting up a battle together](pictures/friend.jpg)
 
 Play one battle, or best of 3 or 5. You can also send people a link to watch.
 
-You connect straight to each other, so your friend's device can see your internet address. Only share codes with people you know.
+Only one device? **On this screen** lets you take turns on it.
+
+You connect straight to each other online, so your friend's device can see your internet address. Only share codes with people you know.
 
 ## Twelve armies
 
@@ -69,29 +73,19 @@ The newest are the Vikings, the Samurai and the Pirates, and the War Machines ar
 |---|---|
 | ![A Pirate calls the kraken](pictures/pirate-kraken.gif) | ![A Viking dragon ship breaks through the board](pictures/viking-dragon.gif) |
 
-Each side picks its own army and two colors.
+Each side picks its own army, and every army has colors of its own.
 
 ## Eighteen places
 
-![Snowy Longhouse, Blossom Garden, Pirate Deck and Machine Foundry](pictures/new-places.jpg)
+![Gothic Hall, Castle Courtyard, Torch Arena, Enchanted Forest, Desert Ruins, Frozen Peak, Volcano, Sunken Atlantis and Starfield Void](pictures/places.jpg)
 
-![Volcano, Sunken Atlantis, Frozen Peak, Enchanted Forest, Golden Court and Blood Moon Hall](pictures/places.jpg)
-
-![Pharaoh's Tomb](pictures/tomb.jpg)
-
-## The tournament
-
-![A golden cup rises out of the board](pictures/cup.jpg)
-
-Four cups, with four champions each. Beat all four in a row and the cup is yours. You may lose once.
-
-Or hold one with friends. Up to eight of you join with a single code, computer champions take the empty seats, and the winner gets the cup.
+![Cloud Summit, Golden Court, Crystal Cavern, Pharaoh's Tomb, Snowy Longhouse, Blossom Garden, Pirate Deck, Machine Foundry and Blood Moon Hall](pictures/new-places.jpg)
 
 ## Against the computer
 
-![A battle in the Gothic Hall](pictures/board.jpg)
+![A battle in the Castle Courtyard](pictures/board.jpg)
 
-The first opponent misses a lot, and each win brings a slightly sharper one. There's also a campaign of sixteen battles with four bosses, which gets easier each time you lose, a puzzle every day, twelve lessons for beginners and 30 trophies, plus Chess960, Horde and King of the Hill.
+The first opponent misses a lot, and each win brings a slightly sharper one. There's also a campaign of sixteen battles with four bosses, which gets easier each time you lose, a puzzle every day, twelve lessons for beginners and 28 trophies, plus Chess960, Horde and King of the Hill.
 
 ![The Pale King, the last boss](pictures/boss.jpg)
 
