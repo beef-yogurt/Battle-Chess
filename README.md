@@ -14,7 +14,7 @@ Nothing to install. It works on phones too, upright or sideways.
 
 ### Or download the app
 
-The browser has version 3.6. The Windows, Mac and Linux apps are 3.2 and the Android app is 3.0. New ones follow in January. To play a friend, you both need the same version.
+The browser has version 3.7. The Windows, Mac and Linux apps are 3.2 and the Android app is 3.0. New ones follow in January. To play a friend, you both need the same version.
 
 | | |
 |---|---|
