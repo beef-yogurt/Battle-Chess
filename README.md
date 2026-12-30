@@ -87,7 +87,7 @@ Each side picks its own army, and every army has colors of its own.
 
 The first opponent misses a lot, and each win brings a slightly sharper one. There's also a campaign of sixteen battles with four bosses, which gets easier each time you lose, a puzzle every day, twelve lessons for beginners and 28 trophies, plus Chess960, Horde and King of the Hill.
 
-![The Pale King, the last boss](pictures/boss.jpg)
+![The Stone Warden, one of the four bosses](pictures/boss.jpg)
 
 ## On a phone
 
